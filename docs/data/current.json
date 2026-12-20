@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "run_date": "2026-12-19",
-  "run_datetime": "2026-12-19T03:01:39Z",
+  "run_date": "2026-12-20",
+  "run_datetime": "2026-12-20T03:01:52Z",
   "previous_trading_day": "2026-12-18",
-  "today_trading_day": "2026-12-19",
+  "today_trading_day": "2026-12-20",
   "next_trading_day": "2026-12-21",
   "yfinance_version": "1.1.0",
   "tickers_csv_path": "data/tickers.csv",
@@ -13,8 +13,7 @@
     "NO_ACTION": 148
   },
   "source_counts": {
-    "yfinance_get_earnings_dates": 143,
-    "yfinance_calendar": 2,
+    "yfinance_get_earnings_dates": 145,
     "yfinance_no_date": 2,
     "disabled": 1
   },
@@ -24,8 +23,8 @@
   },
   "rows": [
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BHP",
       "symbol": "BHP.AX",
       "country": "Australia",
@@ -40,14 +39,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "WES",
       "symbol": "WES.AX",
       "country": "Australia",
@@ -61,14 +60,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "NAB",
       "symbol": "NAB.AX",
       "country": "Australia",
@@ -83,14 +82,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CBA",
       "symbol": "CBA.AX",
       "country": "Australia",
@@ -104,14 +103,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "NOKIA",
       "symbol": "NOKIA.HE",
       "country": "Finland",
@@ -215,14 +214,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "NESTE",
       "symbol": "NESTE.HE",
       "country": "Finland",
@@ -322,14 +321,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "LVMH",
       "symbol": "MC.PA",
       "country": "France",
@@ -343,14 +342,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "OREP",
       "symbol": "OR.PA",
       "country": "France",
@@ -366,14 +365,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "HRMS",
       "symbol": "RMS.PA",
       "country": "France",
@@ -387,14 +386,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BNPP",
       "symbol": "BNP.PA",
       "country": "France",
@@ -496,14 +495,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "AIR",
       "symbol": "AIR.PA",
       "country": "France",
@@ -607,14 +606,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "AIRP",
       "symbol": "AI.PA",
       "country": "France",
@@ -639,14 +638,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "TTEF",
       "symbol": "TTE.PA",
       "country": "France",
@@ -750,14 +749,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BEIG",
       "symbol": "BEI.DE",
       "country": "Germany",
@@ -797,14 +796,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ADSGN",
       "symbol": "ADS.DE",
       "country": "Germany",
@@ -885,14 +884,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "MBGn",
       "symbol": "MBG.DE",
       "country": "Germany",
@@ -995,14 +994,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "VOW3d",
       "symbol": "VOW3.DE",
       "country": "Germany",
@@ -1085,14 +1084,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "VNAn",
       "symbol": "VNA.DE",
       "country": "Germany",
@@ -1154,14 +1153,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BMWG",
       "symbol": "BMW.DE",
       "country": "Germany",
@@ -1242,14 +1241,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "DTGGe",
       "symbol": "DTE.DE",
       "country": "Germany",
@@ -1330,14 +1329,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BAYNd",
       "symbol": "BAYN.DE",
       "country": "Germany",
@@ -1418,14 +1417,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "SIEGn",
       "symbol": "SIE.DE",
       "country": "Germany",
@@ -1506,14 +1505,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "DTEGn",
       "symbol": "DTE.DE",
       "country": "Germany",
@@ -1594,14 +1593,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "MRCG",
       "symbol": "MRK.DE",
       "country": "Germany",
@@ -1681,35 +1680,101 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ALVG",
       "symbol": "ALV.DE",
       "country": "Germany",
       "earnings_date": "2027-02-24",
       "earnings_history": [
-        "2027-02-24"
+        "2027-02-24",
+        "2026-11-12",
+        "2026-08-07",
+        "2026-02-26",
+        "2025-11-14",
+        "2025-08-07",
+        "2025-05-15",
+        "2025-02-28",
+        "2024-11-13",
+        "2024-08-08",
+        "2024-05-15",
+        "2024-02-23",
+        "2023-11-10",
+        "2023-08-10",
+        "2023-05-12",
+        "2023-02-16",
+        "2022-11-09",
+        "2022-08-05",
+        "2022-05-16",
+        "2022-02-17",
+        "2021-11-25",
+        "2021-08-06",
+        "2021-05-12",
+        "2021-02-18",
+        "2020-11-05",
+        "2020-08-04",
+        "2020-05-11",
+        "2020-02-21",
+        "2019-11-07",
+        "2019-08-01",
+        "2019-05-13",
+        "2019-02-15",
+        "2018-11-09",
+        "2018-08-03",
+        "2018-05-15",
+        "2018-02-16",
+        "2017-11-09",
+        "2017-08-04",
+        "2017-05-12",
+        "2017-02-16",
+        "2016-11-11",
+        "2016-08-05",
+        "2016-05-11",
+        "2016-02-19",
+        "2015-11-06",
+        "2015-08-07",
+        "2015-05-12",
+        "2015-02-26",
+        "2014-11-06",
+        "2014-08-08",
+        "2014-05-14",
+        "2014-02-27",
+        "2013-11-08",
+        "2013-08-02",
+        "2013-05-15",
+        "2013-02-21",
+        "2012-11-09",
+        "2012-08-03",
+        "2012-05-15",
+        "2012-02-23",
+        "2011-11-10",
+        "2011-08-05",
+        "2011-05-12",
+        "2011-02-24",
+        "2010-11-10",
+        "2010-08-06",
+        "2010-05-12"
       ],
-      "earnings_date_source": "yfinance_calendar",
+      "earnings_date_source": "yfinance_get_earnings_dates",
       "signal": "NO_ACTION",
       "is_open_trade": false,
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "700",
       "symbol": "0700.HK",
       "country": "Hong Kong",
@@ -1811,14 +1876,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "9618",
       "symbol": "9618.HK",
       "country": "Hong Kong",
@@ -1858,14 +1923,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ENI",
       "symbol": "ENI.MI",
       "country": "Italy",
@@ -1968,14 +2033,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CRDI",
       "symbol": "UCG.MI",
       "country": "Italy",
@@ -2066,14 +2131,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "STLAM",
       "symbol": "STLA.MI",
       "country": "Italy",
@@ -2085,14 +2150,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "get_earnings_dates_empty | calendar_empty",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ISP",
       "symbol": "ISP.MI",
       "country": "Italy",
@@ -2195,14 +2260,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "RACE",
       "symbol": "RACE.MI",
       "country": "Italy",
@@ -2260,35 +2325,123 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ENEI",
       "symbol": "ENEL.MI",
       "country": "Italy",
       "earnings_date": "2027-03-18",
       "earnings_history": [
-        "2027-03-18"
+        "2027-03-18",
+        "2026-11-11",
+        "2026-07-31",
+        "2026-05-07",
+        "2026-03-18",
+        "2025-11-12",
+        "2025-07-30",
+        "2025-05-08",
+        "2025-03-12",
+        "2024-11-05",
+        "2024-07-25",
+        "2024-05-09",
+        "2024-03-21",
+        "2023-11-07",
+        "2023-07-26",
+        "2023-05-03",
+        "2023-03-16",
+        "2022-11-03",
+        "2022-07-28",
+        "2022-05-04",
+        "2022-03-17",
+        "2021-11-04",
+        "2021-07-29",
+        "2021-05-06",
+        "2021-03-18",
+        "2020-11-05",
+        "2020-07-29",
+        "2020-05-06",
+        "2020-03-19",
+        "2019-11-12",
+        "2019-08-01",
+        "2019-05-08",
+        "2019-03-21",
+        "2018-11-06",
+        "2018-07-31",
+        "2018-05-09",
+        "2018-03-22",
+        "2017-11-09",
+        "2017-07-27",
+        "2017-05-12",
+        "2017-03-17",
+        "2016-11-10",
+        "2016-07-29",
+        "2016-05-09",
+        "2016-03-22",
+        "2015-11-13",
+        "2015-07-30",
+        "2015-05-08",
+        "2014-11-11",
+        "2014-07-31",
+        "2014-05-08",
+        "2014-03-12",
+        "2013-11-20",
+        "2013-08-01",
+        "2013-05-07",
+        "2013-03-13",
+        "2012-11-19",
+        "2012-08-02",
+        "2012-05-14",
+        "2012-04-06",
+        "2011-11-09",
+        "2011-08-03",
+        "2011-05-12",
+        "2011-03-16",
+        "2010-11-12",
+        "2010-07-30",
+        "2010-05-14",
+        "2010-03-18",
+        "2009-11-04",
+        "2009-07-31",
+        "2009-05-12",
+        "2009-03-12",
+        "2008-11-11",
+        "2008-08-01",
+        "2008-05-14",
+        "2008-03-13",
+        "2007-11-08",
+        "2007-09-06",
+        "2007-05-09",
+        "2007-03-28",
+        "2006-11-09",
+        "2006-09-07",
+        "2006-05-11",
+        "2006-03-23",
+        "2005-11-09",
+        "2005-09-08",
+        "2005-05-12",
+        "2004-11-11",
+        "2004-09-09"
       ],
-      "earnings_date_source": "yfinance_calendar",
+      "earnings_date_source": "yfinance_get_earnings_dates",
       "signal": "NO_ACTION",
       "is_open_trade": false,
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CNHI",
       "symbol": "",
       "country": "",
@@ -2300,14 +2453,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "disabled_in_tickers_csv",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "3382",
       "symbol": "3382.T",
       "country": "Japan",
@@ -2380,14 +2533,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "6501",
       "symbol": "6501.T",
       "country": "Japan",
@@ -2491,14 +2644,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "6594",
       "symbol": "6594.T",
       "country": "Japan",
@@ -2594,14 +2747,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "4568",
       "symbol": "4568.T",
       "country": "Japan",
@@ -2689,14 +2842,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "7203",
       "symbol": "7203.T",
       "country": "Japan",
@@ -2733,7 +2886,7 @@
         "2020-02-06",
         "2019-11-07",
         "2019-08-01",
-        "2019-05-07",
+        "2019-05-08",
         "2019-02-06",
         "2018-11-05",
         "2018-08-03",
@@ -2754,7 +2907,7 @@
         "2014-11-05",
         "2014-08-05",
         "2014-05-08",
-        "2014-02-04",
+        "2014-02-03",
         "2013-11-06",
         "2013-08-09",
         "2013-05-08",
@@ -2800,14 +2953,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "4661",
       "symbol": "4661.T",
       "country": "Japan",
@@ -2887,14 +3040,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "6861",
       "symbol": "6861.T",
       "country": "Japan",
@@ -2978,14 +3131,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "6981",
       "symbol": "6981.T",
       "country": "Japan",
@@ -3085,14 +3238,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "8035",
       "symbol": "8035.T",
       "country": "Japan",
@@ -3193,14 +3346,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "6367",
       "symbol": "6367.T",
       "country": "Japan",
@@ -3284,14 +3437,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "8766",
       "symbol": "8766.T",
       "country": "Japan",
@@ -3354,14 +3507,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ASML",
       "symbol": "ASML",
       "country": "United States",
@@ -3474,14 +3627,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "HEIN",
       "symbol": "HEIA.AS",
       "country": "Netherlands",
@@ -3496,14 +3649,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "SGXL",
       "symbol": "S68.SI",
       "country": "Singapore",
@@ -3582,14 +3735,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "WLIL",
       "symbol": "F34.SI",
       "country": "Singapore",
@@ -3665,14 +3818,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "JCYC",
       "symbol": "C07.SI",
       "country": "Singapore",
@@ -3708,14 +3861,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CAPN",
       "symbol": "9CI.SI",
       "country": "Singapore",
@@ -3729,14 +3882,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "SIAL",
       "symbol": "C6L.SI",
       "country": "Singapore",
@@ -3834,14 +3987,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "HKLD",
       "symbol": "H78.SI",
       "country": "Singapore",
@@ -3855,14 +4008,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "SAN",
       "symbol": "SAN.MC",
       "country": "Spain",
@@ -3964,14 +4117,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BBVA",
       "symbol": "BBVA.MC",
       "country": "Spain",
@@ -4074,14 +4227,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CABK",
       "symbol": "CABK.MC",
       "country": "Spain",
@@ -4156,14 +4309,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ITX",
       "symbol": "ITX.MC",
       "country": "Spain",
@@ -4171,7 +4324,6 @@
       "earnings_history": [
         "2027-03-10",
         "2026-12-01",
-        "2026-09-08",
         "2026-06-03",
         "2026-03-10",
         "2025-12-02",
@@ -4266,14 +4418,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "VOLVa",
       "symbol": "VOLV-A.ST",
       "country": "Sweden",
@@ -4285,14 +4437,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "get_earnings_dates_empty | calendar_no_earnings_date",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BARC",
       "symbol": "BARC.L",
       "country": "United Kingdom",
@@ -4374,14 +4526,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "HSBA",
       "symbol": "HSBA.L",
       "country": "United Kingdom",
@@ -4458,14 +4610,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "SHEL",
       "symbol": "SHEL.L",
       "country": "United Kingdom",
@@ -4559,14 +4711,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "AZN",
       "symbol": "AZN.L",
       "country": "United Kingdom",
@@ -4670,14 +4822,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "VOD",
       "symbol": "VOD.L",
       "country": "United Kingdom",
@@ -4705,14 +4857,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BATS",
       "symbol": "BATS.L",
       "country": "United Kingdom",
@@ -4746,14 +4898,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ULVR",
       "symbol": "ULVR.L",
       "country": "United Kingdom",
@@ -4802,14 +4954,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "LSEG",
       "symbol": "LSEG.L",
       "country": "United Kingdom",
@@ -4824,14 +4976,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ACN",
       "symbol": "ACN",
       "country": "United States",
@@ -4944,14 +5096,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "COST",
       "symbol": "COST",
       "country": "United States",
@@ -5064,14 +5216,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "NKE",
       "symbol": "NKE",
       "country": "United States",
@@ -5184,14 +5336,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "PEP",
       "symbol": "PEP",
       "country": "United States",
@@ -5304,14 +5456,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BLK",
       "symbol": "BLK",
       "country": "United States",
@@ -5353,14 +5505,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "JPM",
       "symbol": "JPM",
       "country": "United States",
@@ -5473,14 +5625,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "WFC",
       "symbol": "WFC",
       "country": "United States",
@@ -5593,14 +5745,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "GS",
       "symbol": "GS",
       "country": "United States",
@@ -5713,14 +5865,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "JNJ",
       "symbol": "JNJ",
       "country": "United States",
@@ -5833,14 +5985,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "MS",
       "symbol": "MS",
       "country": "United States",
@@ -5953,14 +6105,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ABT",
       "symbol": "ABT",
       "country": "United States",
@@ -6073,14 +6225,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "TSLA",
       "symbol": "TSLA",
       "country": "United States",
@@ -6159,14 +6311,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BAC",
       "symbol": "BAC",
       "country": "United States",
@@ -6279,14 +6431,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BX",
       "symbol": "BX",
       "country": "United States",
@@ -6378,14 +6530,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ISRG",
       "symbol": "ISRG",
       "country": "United States",
@@ -6498,14 +6650,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "UNP",
       "symbol": "UNP",
       "country": "United States",
@@ -6618,14 +6770,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "AXP",
       "symbol": "AXP",
       "country": "United States",
@@ -6738,14 +6890,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "GE",
       "symbol": "GE",
       "country": "United States",
@@ -6857,14 +7009,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "NFLX",
       "symbol": "NFLX",
       "country": "United States",
@@ -6976,14 +7128,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "PM",
       "symbol": "PM",
       "country": "United States",
@@ -7072,14 +7224,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "VZ",
       "symbol": "VZ",
       "country": "United States",
@@ -7192,14 +7344,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "META",
       "symbol": "META",
       "country": "United States",
@@ -7271,14 +7423,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "KO",
       "symbol": "KO",
       "country": "United States",
@@ -7391,14 +7543,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BA",
       "symbol": "BA",
       "country": "United States",
@@ -7511,14 +7663,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "NOW",
       "symbol": "NOW",
       "country": "United States",
@@ -7590,14 +7742,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "T",
       "symbol": "T",
       "country": "United States",
@@ -7710,14 +7862,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "IBM",
       "symbol": "IBM",
       "country": "United States",
@@ -7830,14 +7982,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "NEE",
       "symbol": "NEE",
       "country": "United States",
@@ -7949,14 +8101,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "SAP",
       "symbol": "SAP",
       "country": "United States",
@@ -8069,14 +8221,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "TMO",
       "symbol": "TMO",
       "country": "United States",
@@ -8189,14 +8341,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "MCD",
       "symbol": "MCD",
       "country": "United States",
@@ -8309,14 +8461,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "MA",
       "symbol": "MA",
       "country": "United States",
@@ -8412,14 +8564,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "AAPL",
       "symbol": "AAPL",
       "country": "United States",
@@ -8531,14 +8683,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "LIN",
       "symbol": "LIN",
       "country": "United States",
@@ -8650,14 +8802,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "AMZN",
       "symbol": "AMZN",
       "country": "United States",
@@ -8769,14 +8921,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "HON",
       "symbol": "HON",
       "country": "United States",
@@ -8888,14 +9040,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "INTC",
       "symbol": "INTC",
       "country": "United States",
@@ -9007,14 +9159,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "TMUS",
       "symbol": "TMUS",
       "country": "United States",
@@ -9082,14 +9234,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "XOM",
       "symbol": "XOM",
       "country": "United States",
@@ -9202,14 +9354,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CVX",
       "symbol": "CVX",
       "country": "United States",
@@ -9322,14 +9474,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ABBV",
       "symbol": "ABBV",
       "country": "United States",
@@ -9399,14 +9551,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "PG",
       "symbol": "PG",
       "country": "United States",
@@ -9519,14 +9671,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "DHR",
       "symbol": "DHR",
       "country": "United States",
@@ -9639,14 +9791,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "UPS",
       "symbol": "UPS",
       "country": "United States",
@@ -9759,14 +9911,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "GOOG",
       "symbol": "GOOGL",
       "country": "United States",
@@ -9869,14 +10021,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "PYPL",
       "symbol": "PYPL",
       "country": "United States",
@@ -9936,14 +10088,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "V",
       "symbol": "V",
       "country": "United States",
@@ -10032,14 +10184,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "MMM",
       "symbol": "MMM",
       "country": "United States",
@@ -10152,14 +10304,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "TXN",
       "symbol": "TXN",
       "country": "United States",
@@ -10272,14 +10424,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "LMT",
       "symbol": "LMT",
       "country": "United States",
@@ -10392,14 +10544,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "RTX",
       "symbol": "RTX",
       "country": "United States",
@@ -10512,14 +10664,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "UNH",
       "symbol": "UNH",
       "country": "United States",
@@ -10632,14 +10784,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "MSFT",
       "symbol": "MSFT",
       "country": "United States",
@@ -10752,14 +10904,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BKNG",
       "symbol": "BKNG",
       "country": "United States",
@@ -10871,14 +11023,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ABNB",
       "symbol": "ABNB",
       "country": "United States",
@@ -10916,14 +11068,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CVS",
       "symbol": "CVS",
       "country": "United States",
@@ -11036,14 +11188,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BMY",
       "symbol": "BMY",
       "country": "United States",
@@ -11156,14 +11308,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "SHOP",
       "symbol": "SHOP",
       "country": "United States",
@@ -11223,14 +11375,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "SBUX",
       "symbol": "SBUX",
       "country": "United States",
@@ -11343,14 +11495,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "COP",
       "symbol": "COP",
       "country": "United States",
@@ -11463,14 +11615,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "MRK",
       "symbol": "MRK",
       "country": "United States",
@@ -11583,14 +11735,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "LLY",
       "symbol": "LLY",
       "country": "United States",
@@ -11703,14 +11855,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CMCSA",
       "symbol": "CMCSA",
       "country": "United States",
@@ -11823,14 +11975,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "AMD",
       "symbol": "AMD",
       "country": "United States",
@@ -11943,14 +12095,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "PFE",
       "symbol": "PFE",
       "country": "United States",
@@ -12063,14 +12215,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "MDLZ",
       "symbol": "MDLZ",
       "country": "United States",
@@ -12183,14 +12335,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CAT",
       "symbol": "CAT",
       "country": "United States",
@@ -12303,14 +12455,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "DIS",
       "symbol": "DIS",
       "country": "United States",
@@ -12423,14 +12575,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "QCOM",
       "symbol": "QCOM",
       "country": "United States",
@@ -12543,14 +12695,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "HMC",
       "symbol": "HMC",
       "country": "United States",
@@ -12605,14 +12757,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "SONY",
       "symbol": "SONY",
       "country": "United States",
@@ -12707,14 +12859,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CSCO",
       "symbol": "CSCO",
       "country": "United States",
@@ -12826,14 +12978,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "BABA",
       "symbol": "BABA",
       "country": "United States",
@@ -12898,14 +13050,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "LI",
       "symbol": "LI",
       "country": "United States",
@@ -12945,14 +13097,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "HD",
       "symbol": "HD",
       "country": "United States",
@@ -13065,14 +13217,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "NVDA",
       "symbol": "NVDA",
       "country": "United States",
@@ -13183,14 +13335,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "INTU",
       "symbol": "INTU",
       "country": "United States",
@@ -13303,14 +13455,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "WMT",
       "symbol": "WMT",
       "country": "United States",
@@ -13422,14 +13574,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "CRM",
       "symbol": "CRM",
       "country": "United States",
@@ -13533,14 +13685,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ADBE",
       "symbol": "ADBE",
       "country": "United States",
@@ -13653,14 +13805,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "AVGO",
       "symbol": "AVGO",
       "country": "United States",
@@ -13744,14 +13896,14 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     },
     {
-      "run_date": "2026-12-19",
-      "run_datetime": "2026-12-19T03:01:39Z",
+      "run_date": "2026-12-20",
+      "run_datetime": "2026-12-20T03:01:52Z",
       "label": "ORCL",
       "symbol": "ORCL",
       "country": "United States",
@@ -13863,10 +14015,10 @@
       "is_keep_closed": false,
       "is_close_only": false,
       "previous_trading_day": "2026-12-18",
-      "today_trading_day": "2026-12-19",
+      "today_trading_day": "2026-12-20",
       "next_trading_day": "2026-12-21",
       "note": "earnings_not_in_signal_window",
-      "created_at": "2026-12-19T03:01:39Z"
+      "created_at": "2026-12-20T03:01:52Z"
     }
   ]
 }
